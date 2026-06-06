@@ -7,21 +7,22 @@ Dibangun dengan Flutter, berjalan di Android & iOS.
 
 ## Fitur Aplikasi
 
-| Layar | Deskripsi |
-|---|---|
-| **Splash Screen** | Animasi loading, cek sesi login |
-| **Login / Register** | Multi-user, simpan ke SharedPreferences |
-| **Dashboard** | Level air real-time, grafik tren, statistik, log terakhir |
-| **Kontrol Pompa** | Toggle mode Otomatis/Manual, simulator kondisi air |
-| **Riwayat Log** | Semua aktivitas sistem secara kronologis |
-| **Notifikasi** | Push simulasi saat air habis/penuh, badge counter |
-| **Pengaturan** | Ambang batas otomatisasi, ganti password, logout |
+| Layar                | Deskripsi                                                 |
+| -------------------- | --------------------------------------------------------- |
+| **Splash Screen**    | Animasi loading, cek sesi login                           |
+| **Login / Register** | Multi-user, simpan ke SharedPreferences                   |
+| **Dashboard**        | Level air real-time, grafik tren, statistik, log terakhir |
+| **Kontrol Pompa**    | Toggle mode Otomatis/Manual, simulator kondisi air        |
+| **Riwayat Log**      | Semua aktivitas sistem secara kronologis                  |
+| **Notifikasi**       | Push simulasi saat air habis/penuh, badge counter         |
+| **Pengaturan**       | Ambang batas otomatisasi, ganti password, logout          |
 
 ---
 
 ## Cara Menjalankan
 
 ### Prasyarat
+
 - Flutter SDK >= 3.0.0 sudah terinstall
 - Android Studio / VS Code
 - Emulator Android / iOS atau perangkat fisik
@@ -30,7 +31,7 @@ Dibangun dengan Flutter, berjalan di Android & iOS.
 
 ```bash
 # 1. Masuk ke folder project Flutter
-cd flutter_app
+cd smartwater-iot
 
 # 2. Install semua dependency
 flutter pub get
